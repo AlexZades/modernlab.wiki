@@ -38,7 +38,7 @@ Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, 
 > **legend : _boolean_, optional**
 > - determines if legend is graphed
 
-> **guesses : _array_like_** 
+> **guesses : _array_like_, optional**
 > - starting guesses for fit function using p0 parameter in [scipy.optimize.curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)
 
 ### Returns
