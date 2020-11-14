@@ -1,5 +1,3 @@
-# quick_plot
-***
 **quick_plot(**_xdata, ydata, xname = None, yname = None, title = None, linename = None, error = None, fit = None, y_bar = False, legend = False, guesses = None_**)** 
 ***
 ### About
