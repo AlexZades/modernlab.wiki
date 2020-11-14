@@ -13,8 +13,10 @@ Modernlab is a collection of functions aimed at helping with basic data visualiz
 ***
 
 ### Getting Started  
-To install modern lab run the command    
+To install modern lab run the command 
+   
     python pip install modernlab
 
 After pip installing the package put this line at the top of projects you want to use modern lab in
+
     import modernlab
