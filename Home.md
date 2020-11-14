@@ -13,6 +13,6 @@ Modernlab is a collection of functions aimed at helping with basic data visualiz
 ***
 
 ### Getting Started  
-Clone the repo or download the corresponding .py file for the function you need. modernlab.py contains all the functions. Put the .py file into your project folder then import the functions into your project with  
+Clone the repo or download the corresponding .py file for the function you need. **_modernlab.py_** contains all the functions. Put the **_modernlab.py_** file into your project folder then import the functions into your project with  
 
     from modernlab import *
