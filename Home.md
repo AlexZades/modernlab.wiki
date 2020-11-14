@@ -20,3 +20,7 @@ To install modern lab run the command
 After pip installing the package put this line at the top of projects you want to use modern lab in
 
     import modernlab
+
+If that is not working just download [modernlab.py](https://github.com/AlexZades/modernlab/blob/master/modernlab.py) and place it into your project directory then import it with
+
+    from modernlab import *
