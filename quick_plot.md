@@ -1,4 +1,4 @@
-**quick_plot(**_xdata, ydata, xname = None, yname = None, title = None, linename = None, error = None, fit = None, y_bar = False, legend = False, guesses = None_**)** 
+**quick_plot(**_xdata, ydata, xname = None, yname = None, title = None, linename = None, yerror = None, xerror = None, fit = None, y_bar = False, x_bar = False, legend = False, guesses = None_**)** 
 ***
 ### About
 Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, error bars, and more. Used to plot basic plots quickly. Please refer to the notes for best practices for details on how to use the function properly.
@@ -24,14 +24,20 @@ Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, 
 > **linename : _string_, optional**
 > - name of fit line to be displayed in the legend
 
-> **error : _array_like_** 
+> **yerror : _array_like_** 
 > - error values for each value in the ydata array
+
+> **xerror : _array_like_** 
+> - error values for each value in the xdata array
  
 > **fit : _callable_, optional**
 > - function to fit to the xdata and ydata see f parameter in [scipy.optimize.curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)
 
 > **y_bar : _boolean_, optional**
-> - determines if error bars are graphed with the xdata and ydata 
+> - determines if vertical error bars are graphed with the xdata and ydata 
+
+> **x_bar : _boolean_, optional**
+> - determines if horizontal error bars are graphed with the xdata and ydata 
 
 > **legend : _boolean_, optional**
 > - determines if legend is graphed
