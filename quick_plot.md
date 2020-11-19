@@ -1,4 +1,4 @@
-**quick_plot(**_xdata, ydata, xname = None, yname = None, title = None, linename = None, yerror = None, xerror = None, fit = None, y_bar = False, x_bar = False, legend = False, guesses = None_**)** 
+**quick_plot(**_xdata, ydata, xname = None, yname = None, title = None, fitname = None, dataname = None, yerror = None, xerror = None, fit = None, y_bar = False, x_bar = False, legend = False, guesses = None, return_raw = False_**)** 
 ***
 ### About
 Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, error bars, and more. Used to plot basic plots quickly. Please refer to the notes for best practices for details on how to use the function properly.
@@ -21,8 +21,11 @@ Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, 
 > **title : _string_, optional**
 > - plot title
 
-> **linename : _string_, optional**
+> **fitname : _string_, optional**
 > - name of fit line to be displayed in the legend
+
+> **dataname : _string_, optional**
+> - name shown in legend for the graphed data points
 
 > **yerror : _array_like_** 
 > - error values for each value in the ydata array
@@ -45,10 +48,15 @@ Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, 
 > **guesses : _array_like_, optional**
 > - starting guesses for fit function using p0 parameter in [scipy.optimize.curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)
 
-### Returns
-> **Parameters: _string_**
-> - a string of parameters used in the fit function with uncertanties
+> **return_raw : _boolean_, optional**
+> - if true will return Raw_parameters instead of Parameters
 
+### Returns
+> **Parameters: _list_**
+> - a list of strings containing the name of each parameter in the fit function along with its value and uncertainty
+
+> **Raw_Parameters: _list_**
+> - a list containing a list of values for the fit parameters and list of values for the uncertainty in the fit parameters
 
 ***
 ### Notes
