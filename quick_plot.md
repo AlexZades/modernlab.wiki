@@ -1,4 +1,4 @@
-**quick_plot(**_xdata, ydata, xname = None, yname = None, title = None, fitname = None, dataname = None, yerror = None, xerror = None, fit = None, y_bar = False, x_bar = False, legend = False, guesses = None, return_raw = False_**)** 
+**quick_plot(**_xdata, ydata, xname = None, yname = None, title = None, fitname = None, dataname = None, yerror = None, xerror = None, fit = None, y_bar = False, x_bar = False, legend = False, guesses = None, return_raw = False, show = False_**)** 
 ***
 ### About
 Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, error bars, and more. Used to plot basic plots quickly. Please refer to the notes for best practices for details on how to use the function properly.
@@ -50,6 +50,9 @@ Plots data using _matplotlib.pyplot_ with the ability to add tiles, a fit line, 
 
 > **return_raw : _boolean_, optional**
 > - if true will return Raw_parameters instead of Parameters
+
+> **show : _boolean_, optional** 
+> - if true will show the plot _(in ipynb notebooks this happens automatically so there is no need to use this)_
 
 ### Returns
 > **Parameters: _list_**
