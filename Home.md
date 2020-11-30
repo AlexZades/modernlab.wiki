@@ -1,6 +1,6 @@
-# Welcome to the modernlab wiki!
+# Modernlab Version: 0.1.1
 
-## About modernlab
+## About Modernlab
 Modernlab is a collection of functions aimed at helping with basic data visualization and error analysis. I wrote functions to help me in a physics lab class and I thought I would share them in case other people want to use them.
 
 ***
@@ -13,6 +13,7 @@ Modernlab is a collection of functions aimed at helping with basic data visualiz
 ***
 
 ### Getting Started  
+_Please note on RIT's Jupyter hub installations pip installing does not work properly so please install it on your local installation or follow the manual directions below_
 To install modern lab run the command 
    
     python pip install modernlab
