@@ -92,3 +92,10 @@ You can also just call the arguments by name instead of using them positionally 
 
     quick_plot(x, y, xname = x_axis, yname = y_axis, title = title)
 
+The main appeal to quick_plot is you can do everything in one line without 5 lines of calls to matplotlib.pyplot
+
+    quick_plot(x,y,"Distance (M)","Hight (M)", "Hight of ball over distance")
+
+<img src="https://i.imgur.com/mxkOs1v.png" alt="Simple plot with titles 2]" width="400"/>  
+
+
